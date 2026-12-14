@@ -1,0 +1,11 @@
+Card Serial: T-02
+Title: View Supplier Details
+
+User Story:
+As an exporter, I want to open a supplier's details so that I can see their products, harvest season and contact information.
+
+Acceptance Criteria:
+1. Exporter can select a supplier.
+2. System displays the supplier's products.
+3. System displays the harvest season.
+4. System displays supplier contact information.
