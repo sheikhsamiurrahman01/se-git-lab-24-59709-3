@@ -1,0 +1,10 @@
+Card Serial: T-01
+Title: Search Suppliers by Product
+
+User Story:
+As an exporter, I want to search suppliers by product so that I can find who can provide the fruit I need.
+
+Acceptance Criteria:
+1. Exporter can search by fruit name.
+2. System displays matching suppliers.
+3. System displays a message if no supplier is found.
